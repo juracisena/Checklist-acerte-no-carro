@@ -1,1 +1,469 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Checklist gratuito: confira antes de comprar o carro</title>
+<meta name="description" content="Cinco conferências rápidas para você não cair em cilada na compra de um carro usado.">
+<style>
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f3f5f8;
+    color: #1c2430;
+    line-height: 1.5;
+  }
+  .topo {
+    background: #12243f;
+    color: #ffffff;
+    padding: 28px 20px;
+    text-align: center;
+  }
+  .topo h1 { margin: 0 0 8px; font-size: 24px; }
+  .topo p { margin: 0; font-size: 15px; color: #cfd8e6; }
+  .conteudo { max-width: 640px; margin: 0 auto; padding: 20px; }
+  .aviso {
+    background: #fff7e0;
+    border-left: 4px solid #e0a800;
+    padding: 12px 14px;
+    border-radius: 6px;
+    font-size: 14px;
+    margin-bottom: 18px;
+  }
+  .item {
+    background: #ffffff;
+    border-radius: 10px;
+    padding: 16px;
+    margin-bottom: 14px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+  }
+  .item label { display: flex; gap: 12px; cursor: pointer; }
+  .item input[type="checkbox"] {
+    width: 24px; height: 24px; margin-top: 2px; flex-shrink: 0;
+    accent-color: #1a7f4b;
+  }
+  .item h2 { margin: 0 0 4px; font-size: 17px; }
+  .item p { margin: 0; font-size: 14px; color: #445066; }
+  .item input:checked ~ div h2 { text-decoration: line-through; color: #7a8599; }
+  .progresso {
+    text-align: center; font-weight: bold; margin: 18px 0; font-size: 16px;
+  }
+  .caixa {
+    background: #12243f; color: #ffffff; border-radius: 10px;
+    padding: 20px; text-align: center; margin-top: 24px;
+  }
+  .caixa h3 { margin: 0 0 8px; font-size: 18px; }
+  .caixa p { margin: 0 0 14px; font-size: 14px; color: #cfd8e6; }
+  .botao {
+    display: inline-block; background: #1a7f4b; color: #ffffff;
+    text-decoration: none; padding: 12px 20px; border-radius: 8px;
+    font-weight: bold; font-size: 15px; margin: 4px;
+  }
+  .botao.claro { background: #ffffff; color: #12243f; }
+  .rodape { text-align: center; font-size: 12px; color: #7a8599; padding: 20px; }
+</style>
+</head>
+<body>
 
+<div class="topo">
+  <h1>Checklist: confira antes de comprar o carro</h1>
+  <p>Cinco conferências rápidas para não cair em cilada</p>
+</div>
+
+<div class="conteudo">
+
+  <div class="aviso">
+    Marque cada item conforme for conferindo. Se algum item não fechar, não avance na negociação e não pague nenhum sinal.
+  </div>
+
+  <div class="item">
+    <label>
+      <input type="checkbox" onchange="atualizar()">
+      <div>
+        <h2>1. Dados do documento batem com o veículo</h2>
+        <p>Confira se o chassi e a placa do documento são exatamente os do carro que você está vendo.</p>
+      </div>
+    </label>
+  </div>
+
+  <div class="item">
+    <label>
+      <input type="checkbox" onchange="atualizar()">
+      <div>
+        <h2>2. Restrições judiciais ou administrativas</h2>
+        <p>Consulte se existe alguma restrição que possa impedir a transferência ou gerar problema depois da compra.</p>
+      </div>
+    </label>
+  </div>
+
+  <div class="item">
+    <label>
+      <input type="checkbox" onchange="atualizar()">
+      <div>
+        <h2>3. Chassi nos vidros e na lataria</h2>
+        <p>Olhe a numeração do chassi nos vidros e na lataria. Diferenças podem indicar reparo pesado ou peças trocadas.</p>
+      </div>
+    </label>
+  </div>
+
+  <div class="item">
+    <label>
+      <input type="checkbox" onchange="atualizar()">
+      <div>
+        <h2>4. Pneus na medida do fabricante</h2>
+        <p>Veja se os quatro pneus são da mesma medida e se seguem a medida indicada pelo fabricante do carro.</p>
+      </div>
+    </label>
+  </div>
+
+  <div class="item">
+    <label>
+      <input type="checkbox" onchange="atualizar()">
+      <div>
+        <h2>5. Adaptações no motor e ao redor</h2>
+        <p>Observe se há adaptações no motor ou nos componentes ao redor que não fazem parte do projeto original.</p>
+      </div>
+    </label>
+  </div>
+
+  <div class="progresso" id="progresso">0 de 5 itens conferidos</div>
+
+  <div class="caixa">
+    <h3>Quer decidir com mais segurança?</h3>
+    <p>O ebook Acerte no Carro ensina um método para escolher o carro certo para a sua realidade, sem lista pronta.</p>
+    <!-- TROCAR: coloque abaixo o link do ebook na Hotmart -->
+    <a class="botao" href="<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Checklist gratuito: confira antes de comprar o carro</title>
+<meta name="description" content="Cinco conferências rápidas para você não cair em cilada na compra de um carro usado.">
+<style>
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f3f5f8;
+    color: #1c2430;
+    line-height: 1.5;
+  }
+  .topo {
+    background: #12243f;
+    color: #ffffff;
+    padding: 28px 20px;
+    text-align: center;
+  }
+  .topo h1 { margin: 0 0 8px; font-size: 24px; }
+  .topo p { margin: 0; font-size: 15px; color: #cfd8e6; }
+  .conteudo { max-width: 640px; margin: 0 auto; padding: 20px; }
+  .aviso {
+    background: #fff7e0;
+    border-left: 4px solid #e0a800;
+    padding: 12px 14px;
+    border-radius: 6px;
+    font-size: 14px;
+    margin-bottom: 18px;
+  }
+  .item {
+    background: #ffffff;
+    border-radius: 10px;
+    padding: 16px;
+    margin-bottom: 14px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+  }
+  .item label { display: flex; gap: 12px; cursor: pointer; }
+  .item input[type="checkbox"] {
+    width: 24px; height: 24px; margin-top: 2px; flex-shrink: 0;
+    accent-color: #1a7f4b;
+  }
+  .item h2 { margin: 0 0 4px; font-size: 17px; }
+  .item p { margin: 0; font-size: 14px; color: #445066; }
+  .item input:checked ~ div h2 { text-decoration: line-through; color: #7a8599; }
+  .progresso {
+    text-align: center; font-weight: bold; margin: 18px 0; font-size: 16px;
+  }
+  .caixa {
+    background: #12243f; color: #ffffff; border-radius: 10px;
+    padding: 20px; text-align: center; margin-top: 24px;
+  }
+  .caixa h3 { margin: 0 0 8px; font-size: 18px; }
+  .caixa p { margin: 0 0 14px; font-size: 14px; color: #cfd8e6; }
+  .botao {
+    display: inline-block; background: #1a7f4b; color: #ffffff;
+    text-decoration: none; padding: 12px 20px; border-radius: 8px;
+    font-weight: bold; font-size: 15px; margin: 4px;
+  }
+  .botao.claro { background: #ffffff; color: #12243f; }
+  .rodape { text-align: center; font-size: 12px; color: #7a8599; padding: 20px; }
+</style>
+</head>
+<body>
+
+<div class="topo">
+  <h1>Checklist: confira antes de comprar o carro</h1>
+  <p>Cinco conferências rápidas para não cair em cilada</p>
+</div>
+
+<div class="conteudo">
+
+  <div class="aviso">
+    Marque cada item conforme for conferindo. Se algum item não fechar, não avance na negociação e não pague nenhum sinal.
+  </div>
+
+  <div class="item">
+    <label>
+      <input type="checkbox" onchange="atualizar()">
+      <div>
+        <h2>1. Dados do documento batem com o veículo</h2>
+        <p>Confira se o chassi e a placa do documento são exatamente os do carro que você está vendo.</p>
+      </div>
+    </label>
+  </div>
+
+  <div class="item">
+    <label>
+      <input type="checkbox" onchange="atualizar()">
+      <div>
+        <h2>2. Restrições judiciais ou administrativas</h2>
+        <p>Consulte se existe alguma restrição que possa impedir a transferência ou gerar problema depois da compra.</p>
+      </div>
+    </label>
+  </div>
+
+  <div class="item">
+    <label>
+      <input type="checkbox" onchange="atualizar()">
+      <div>
+        <h2>3. Chassi nos vidros e na lataria</h2>
+        <p>Olhe a numeração do chassi nos vidros e na lataria. Diferenças podem indicar reparo pesado ou peças trocadas.</p>
+      </div>
+    </label>
+  </div>
+
+  <div class="item">
+    <label>
+      <input type="checkbox" onchange="atualizar()">
+      <div>
+        <h2>4. Pneus na medida do fabricante</h2>
+        <p>Veja se os quatro pneus são da mesma medida e se seguem a medida indicada pelo fabricante do carro.</p>
+      </div>
+    </label>
+  </div>
+
+  <div class="item">
+    <label>
+      <input type="checkbox" onchange="atualizar()">
+      <div>
+        <h2>5. Adaptações no motor e ao redor</h2>
+        <p>Observe se há adaptações no motor ou nos componentes ao redor que não fazem parte do projeto original.</p>
+      </div>
+    </label>
+  </div>
+
+  <div class="progresso" id="progresso">0 de 5 itens conferidos</div>
+
+  <div class="caixa">
+    <h3>Quer decidir com mais segurança?</h3>
+    <p>O ebook Acerte no Carro ensina um método para escolher o carro certo para a sua realidade, sem lista pronta.</p>
+    <!-- TROCAR: coloque abaixo o link do ebook na Hotmart -->
+    <a class="botao" href="<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Checklist gratuito: confira antes de comprar o carro</title>
+<meta name="description" content="Cinco conferências rápidas para você não cair em cilada na compra de um carro usado.">
+<style>
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f3f5f8;
+    color: #1c2430;
+    line-height: 1.5;
+  }
+  .topo {
+    background: #12243f;
+    color: #ffffff;
+    padding: 28px 20px;
+    text-align: center;
+  }
+  .topo h1 { margin: 0 0 8px; font-size: 24px; }
+  .topo p { margin: 0; font-size: 15px; color: #cfd8e6; }
+  .conteudo { max-width: 640px; margin: 0 auto; padding: 20px; }
+  .aviso {
+    background: #fff7e0;
+    border-left: 4px solid #e0a800;
+    padding: 12px 14px;
+    border-radius: 6px;
+    font-size: 14px;
+    margin-bottom: 18px;
+  }
+  .item {
+    background: #ffffff;
+    border-radius: 10px;
+    padding: 16px;
+    margin-bottom: 14px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+  }
+  .item label { display: flex; gap: 12px; cursor: pointer; }
+  .item input[type="checkbox"] {
+    width: 24px; height: 24px; margin-top: 2px; flex-shrink: 0;
+    accent-color: #1a7f4b;
+  }
+  .item h2 { margin: 0 0 4px; font-size: 17px; }
+  .item p { margin: 0; font-size: 14px; color: #445066; }
+  .item input:checked ~ div h2 { text-decoration: line-through; color: #7a8599; }
+  .progresso {
+    text-align: center; font-weight: bold; margin: 18px 0; font-size: 16px;
+  }
+  .caixa {
+    background: #12243f; color: #ffffff; border-radius: 10px;
+    padding: 20px; text-align: center; margin-top: 24px;
+  }
+  .caixa h3 { margin: 0 0 8px; font-size: 18px; }
+  .caixa p { margin: 0 0 14px; font-size: 14px; color: #cfd8e6; }
+  .botao {
+    display: inline-block; background: #1a7f4b; color: #ffffff;
+    text-decoration: none; padding: 12px 20px; border-radius: 8px;
+    font-weight: bold; font-size: 15px; margin: 4px;
+  }
+  .botao.claro { background: #ffffff; color: #12243f; }
+  .rodape { text-align: center; font-size: 12px; color: #7a8599; padding: 20px; }
+</style>
+</head>
+<body>
+
+<div class="topo">
+  <h1>Checklist: confira antes de comprar o carro</h1>
+  <p>Cinco conferências rápidas para não cair em cilada</p>
+</div>
+
+<div class="conteudo">
+
+  <div class="aviso">
+    Marque cada item conforme for conferindo. Se algum item não fechar, não avance na negociação e não pague nenhum sinal.
+  </div>
+
+  <div class="item">
+    <label>
+      <input type="checkbox" onchange="atualizar()">
+      <div>
+        <h2>1. Dados do documento batem com o veículo</h2>
+        <p>Confira se o chassi e a placa do documento são exatamente os do carro que você está vendo.</p>
+      </div>
+    </label>
+  </div>
+
+  <div class="item">
+    <label>
+      <input type="checkbox" onchange="atualizar()">
+      <div>
+        <h2>2. Restrições judiciais ou administrativas</h2>
+        <p>Consulte se existe alguma restrição que possa impedir a transferência ou gerar problema depois da compra.</p>
+      </div>
+    </label>
+  </div>
+
+  <div class="item">
+    <label>
+      <input type="checkbox" onchange="atualizar()">
+      <div>
+        <h2>3. Chassi nos vidros e na lataria</h2>
+        <p>Olhe a numeração do chassi nos vidros e na lataria. Diferenças podem indicar reparo pesado ou peças trocadas.</p>
+      </div>
+    </label>
+  </div>
+
+  <div class="item">
+    <label>
+      <input type="checkbox" onchange="atualizar()">
+      <div>
+        <h2>4. Pneus na medida do fabricante</h2>
+        <p>Veja se os quatro pneus são da mesma medida e se seguem a medida indicada pelo fabricante do carro.</p>
+      </div>
+    </label>
+  </div>
+
+  <div class="item">
+    <label>
+      <input type="checkbox" onchange="atualizar()">
+      <div>
+        <h2>5. Adaptações no motor e ao redor</h2>
+        <p>Observe se há adaptações no motor ou nos componentes ao redor que não fazem parte do projeto original.</p>
+      </div>
+    </label>
+  </div>
+
+  <div class="progresso" id="progresso">0 de 5 itens conferidos</div>
+
+  <div class="caixa">
+    <h3>Quer decidir com mais segurança?</h3>
+    <p>O ebook Acerte no Carro ensina um método para escolher o carro certo para a sua realidade, sem lista pronta.</p>
+    <!-- TROCAR: coloque abaixo o link do ebook na Hotmart -->
+    <a class="botao" href="LINK_DO_EBOOK_AQUI">Conhecer o ebook</a>
+    <!-- TROCAR: coloque abaixo o seu número com DDD, só dígitos, ex.: 5573900000000 -->
+    <a class="botao claro" href="https://wa.me/NUMERO_AQUI">Falar no WhatsApp</a>
+  </div>
+
+  <div class="rodape">
+    Acerte no Carro · Juraci Sena · Este checklist é um guia de apoio e não substitui uma avaliação técnica do veículo.
+  </div>
+
+</div>
+
+<script>
+  function atualizar() {
+    var marcados = document.querySelectorAll('input[type=checkbox]:checked').length;
+    var texto = marcados + ' de 5 itens conferidos';
+    if (marcados === 5) { texto = 'Tudo conferido! Agora você pode seguir com mais tranquilidade.'; }
+    document.getElementById('progresso').textContent = texto;
+  }
+</script>
+
+</body>
+</html>">Conhecer o ebook</a>
+    <!-- TROCAR: coloque abaixo o seu número com DDD, só dígitos, ex.: 5573900000000 -->
+    <a class="botao claro" href="https://wa.me/73 98243-1904">Falar no WhatsApp</a>
+  </div>
+
+  <div class="rodape">
+    Acerte no Carro · Juraci Sena · Este checklist é um guia de apoio e não substitui uma avaliação técnica do veículo.
+  </div>
+
+</div>
+
+<script>
+  function atualizar() {
+    var marcados = document.querySelectorAll('input[type=checkbox]:checked').length;
+    var texto = marcados + ' de 5 itens conferidos';
+    if (marcados === 5) { texto = 'Tudo conferido! Agora você pode seguir com mais tranquilidade.'; }
+    document.getElementById('progresso').textContent = texto;
+  }
+</script>
+
+</body>
+</html>">Conhecer o ebook</a>
+    <!-- TROCAR: coloque abaixo o seu número com DDD, só dígitos, ex.: 5573900000000 -->
+    <a class="botao claro" href="https://wa.me/73 98243-1904">Falar no WhatsApp</a>
+  </div>
+
+  <div class="rodape">
+    Acerte no Carro · Juraci Sena · Este checklist é um guia de apoio e não substitui uma avaliação técnica do veículo.
+  </div>
+
+</div>
+
+<script>
+  function atualizar() {
+    var marcados = document.querySelectorAll('input[type=checkbox]:checked').length;
+    var texto = marcados + ' de 5 itens conferidos';
+    if (marcados === 5) { texto = 'Tudo conferido! Agora você pode seguir com mais tranquilidade.'; }
+    document.getElementById('progresso').textContent = texto;
+  }
+</script>
+
+</body>
+</html>
